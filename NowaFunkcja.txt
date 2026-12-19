@@ -1,1 +1,1 @@
-NowaFunkcja.txt
+Nowa funkcja: przykładowy opis dodany w ramach ćwiczenia z GitHuba.
